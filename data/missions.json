@@ -1,0 +1,23 @@
+{
+  "arts": {
+    "title": {"en": "Design a poster for your school", "hi": "अपने स्कूल के लिए पोस्टर बनाइए"},
+    "steps": {
+      "en": "1) Pick a message, like 'Keep our village clean'.\n2) Sketch your poster on paper.\n3) Optional: try a free design or AI tool to make a digital version.\n4) Show it to a friend or teacher and ask what to improve.",
+      "hi": "1) एक संदेश चुनिए, जैसे 'हमारा गाँव साफ़ रखें'।\n2) कागज़ पर अपना पोस्टर बनाइए।\n3) चाहें तो किसी मुफ़्त डिज़ाइन या AI टूल से डिजिटल पोस्टर बनाइए।\n4) किसी दोस्त या शिक्षक को दिखाकर पूछिए कि क्या सुधार सकते हैं।"
+    }
+  },
+  "science": {
+    "title": {"en": "Plant growth tracker", "hi": "पौधे की बढ़त का रिकॉर्ड"},
+    "steps": {
+      "en": "1) Pick a small plant or seedling.\n2) Measure its height with a ruler every day for 5 days.\n3) Write the numbers in a table.\n4) Look at the table: how much did it grow each day? Why do you think so?",
+      "hi": "1) कोई छोटा पौधा चुनिए।\n2) 5 दिन तक रोज़ स्केल से उसकी ऊँचाई नापिए।\n3) संख्याओं को एक तालिका में लिखिए।\n4) तालिका देखिए: हर दिन कितना बढ़ा? आपको क्या लगता है, ऐसा क्यों हुआ?"
+    }
+  },
+  "commerce": {
+    "title": {"en": "Run a pretend village shop", "hi": "गाँव की दुकान चलाने का खेल"},
+    "steps": {
+      "en": "1) List 5 items with a buying price and a selling price.\n2) Imagine 10 customers and write what each one buys.\n3) Add up your income and your cost.\n4) Is it profit or loss? How could you earn more?",
+      "hi": "1) 5 चीज़ें लिखिए, हर एक का खरीद भाव और बिक्री भाव।\n2) 10 ग्राहकों की कल्पना कीजिए और लिखिए कि हर कोई क्या खरीदता है।\n3) अपनी आमदनी और लागत जोड़िए।\n4) लाभ हुआ या नुकसान? और कमाई कैसे बढ़ा सकते हैं?"
+    }
+  }
+}
